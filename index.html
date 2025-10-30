@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery | Code Alpha Internship</title>
+    <!-- Linked CSS for styling (Phase 2) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Responsive Image Gallery</h1>
+    </header>
+
+    <!-- A. Filter Controls (Bonus Task) -->
+    <div class="filter-controls">
+        <button class="filter-btn active" data-filter="all">Show All</button>
+        <button class="filter-btn" data-filter="flower">Flowers</button>
+        <button class="filter-btn" data-filter="city">Cityscapes</button>
+        <button class="filter-btn" data-filter="abstract">Abstract</button>
+        <!-- Add more buttons if you have more categories -->
+    </div>
+
+    <!-- B. Main Gallery Section -->
+    <div class="gallery-container">
+        
+        <!-- Example Image 1: Adjust src and data-category for all your images -->
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img1.png" alt="Gazania">
+        </div>
+        
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img2.png" alt="African Daisy">
+        </div>
+        
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img3.png" alt="Cherry Blossom">
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img4.png" alt="Chrysanthemum:">
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img5.png" alt="African Daisy">
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img6.png" alt="Gerbera Daisy">
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img7.png" alt="rose">
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/img8.png" alt="lotus">
+        </div>
+
+        <div class="gallery-item" data-category="city">
+            <img src="images/img9.png" alt="Skyscrapers at night">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img10.png" alt="Busy city street view">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img11.png" alt="Urban landscape with reflections">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img12.png" alt="City view from rooftop">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img13.png" alt="Modern architecture close-up">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img14.png" alt="Downtown area at dusk">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img15.png" alt="City bridge structure">
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="images/img16.png" alt="Panoramic city skyline">
+        </div>
+
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img17.png" alt="Swirling colors and light">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img18.png" alt="Digital art lines and shadows">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img19.png" alt="Minimalist texture close-up">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img20.png" alt="Vibrant fluid dynamics design">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img21.png" alt="Geometric shape composition">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img22.png" alt="Psychedelic wave pattern">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img23.png" alt="Muted tones and brush strokes">
+        </div>
+        <div class="gallery-item" data-category="abstract">
+            <img src="images/img24.png" alt="Fragmented glass effect">
+        </div>
+
+        
+
+    </div>
+
+    <!-- C. Lightbox Modal (Hidden by default in CSS) -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button id="prevBtn" class="nav-btn prev">&leftarrow;</button>
+        <img id="lightbox-image" src="" alt="Gallery Image">
+        <button id="nextBtn" class="nav-btn next">&rightarrow;</button>
+    </div>
+
+    <!-- Linked JavaScript for interactivity (Phase 3) -->
+    <script src="script.js"></script>
+</body>
+</html>
